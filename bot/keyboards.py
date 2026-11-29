@@ -9,6 +9,7 @@ def inline_keyboard(items: dict[str, str]) -> dict[str, Any]:
         ]
     }
 
+
 def start_keyboard() -> dict[str, Any]:
     """Кнопка /start под строкой ввода: нажатие отправляет её текст."""
     return {
