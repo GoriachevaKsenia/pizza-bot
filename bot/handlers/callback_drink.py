@@ -2,8 +2,8 @@ from typing import override
 
 from bot.catalog import DRINKS, PIZZAS, SIZES
 from bot.handlers.callback_step import CallbackStepHandler
-from bot.storage import Order
 from bot.keyboards import start_keyboard
+from bot.storage import Order
 
 
 class CallbackDrinkHandler(CallbackStepHandler):
